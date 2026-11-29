@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio — Adeel Graphix</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<section class="ph-head"><div class="wrap"><p class="tag fade">◆ Portfolio</p><h1 data-split>My <span class="r">portfolio</span></h1><p class="sub fade" style="--s:1">Social Media Post, Album covers, artist posters, AI visuals and video work.</p></div></section>
+
+<section><div class="wrap">
+
+  <div class="head"><h2>Design <span class="r">work</span></h2></div>
+
+    <div class="filters">
+
+      <button class="fb on" data-f="all">All</button>
+      <button class="fb" data-f="album">Social Media Post</button>
+      <button class="fb" data-f="poster">Hip Hop Posters & Album covers</button>
+      <!-- <button class="fb" data-f="ai">AI visuals</button> -->
+      <button class="fb" data-f="music">Music marketing</button>
+      <button class="fb" data-f="carousel">Carousel posts</button>
+
+    </div>
+
+    <div class="pgrid" id="pgrid"></div>
+
+  </div>
+</section>
+
+<section style="background:var(--card)">
+  <div class="wrap">
+    <div class="head"><h2>Video <span class="r">work</span></h2><p>Hip-hop music videos, editing and cinematic AI visuals.</p></div>
+    <div class="vgrid" id="vgrid"></div>
+  </div>
+</section>
+
+<div class="lb" id="lb"><button class="x" id="x" aria-label="Close video">✕</button><video id="lv" controls playsinline></video></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
